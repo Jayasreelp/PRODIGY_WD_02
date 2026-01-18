@@ -1,0 +1,80 @@
+body {
+    font-family: Times New Roman;
+    margin: 0;
+    padding: 0;
+}
+
+.align {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #0a0a0a;
+}
+
+.container {
+    background-color: thistle;
+    height: 350px;
+    width: 550px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+h4 {
+    color: purple;
+    padding: 20px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.digits {
+    font-size: 70px;
+    color: white;
+    font-weight: bold;
+}
+
+.text {
+    font-size: 20px;
+    color: hotpink;
+    font-weight: bold;
+}
+
+#buttons {
+    margin-top: 35px;
+}
+
+.btn1, .btn2, .btn3 {
+    width: 90px;
+    height: 50px;
+    padding: 8px 5px;
+    margin: 10px 25px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: 0.7s;
+    color: white;
+    font-weight: 550;
+    border: 0;
+    font-family: Times New Roman;
+}
+
+.btn1:hover, .btn2:hover, .btn3:hover {
+    color: indigo;
+}
+
+#start {
+    background-color: indigo;
+}
+
+#stop {
+    background-color: mediumpurple;
+}
+
+#reset {
+    background-color: plum;
+}
+
+#start:hover, #stop:hover, #reset:hover {
+    background-color: white;
+}
